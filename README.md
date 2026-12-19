@@ -133,7 +133,7 @@ Ask in plain words:
 
 ## The helper script
 
-`skills/opensourceit/scripts/osi.py` is standard-library Python 3.8+. Nothing to install.
+`skills/opensourceit/scripts/osi.py` is standard-library Python 3.10+. Nothing to install.
 
 ```bash
 osi.py init "Target" --url https://target.example     # create opensourceit/ from templates

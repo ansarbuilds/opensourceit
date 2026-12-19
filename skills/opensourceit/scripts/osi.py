@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """osi.py: helper for the opensourceit skill.
 
-Standard library only (Python 3.8+). Subcommands:
+Standard library only (Python 3.10+). Subcommands:
 
   init       create the opensourceit/ working folder from the templates
   prior-art  search GitHub for existing open-source projects (network)

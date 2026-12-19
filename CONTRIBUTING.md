@@ -24,7 +24,7 @@ cd opensourceit
 python3 -m unittest discover -s tests -v
 ```
 
-Python 3.8 or newer. No packages to install.
+Python 3.10 or newer. No packages to install.
 
 To try your changes in an agent, install from your clone:
 

@@ -2,7 +2,7 @@
 name: opensourceit
 description: Rebuild what an existing app does as an original open-source project, clean-room style. Use when the user wants an open-source alternative, version, clone or equivalent of an app, product or feature ("an open source version of X", "rebuild X but open source", "OSS alternative to X", "make my own free X"). Checks first whether a good open-source alternative already exists, studies the target only from public information, writes a functional spec in its own words, maps each feature to open-source building blocks with licence checks, plans the architecture, builds and tests in slices, and makes the result release-ready with a licence, README, CONTRIBUTING guide and a provenance log. Never copies the target's code, assets, words, name or branding.
 license: MIT
-compatibility: Works in any agent that reads Agent Skills (Claude Code, Google Antigravity, Codex, Gemini CLI, Cursor and others). The helper script needs Python 3.8+ and no packages. Prior-art search uses the network (GitHub API, via gh or GITHUB_TOKEN when present).
+compatibility: Works in any agent that reads Agent Skills (Claude Code, Google Antigravity, Codex, Gemini CLI, Cursor and others). The helper script needs Python 3.10+ and no packages. Prior-art search uses the network (GitHub API, via gh or GITHUB_TOKEN when present).
 metadata:
   author: Mohamed Ansar
   version: "0.1.0"
