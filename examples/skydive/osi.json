@@ -1,0 +1,9 @@
+{
+  "target": "Skydive",
+  "url": "https://openai.com/index/meet-skydive/",
+  "avoid": [
+    "Skydive",
+    "openai.com",
+    "OpenAI"
+  ]
+}

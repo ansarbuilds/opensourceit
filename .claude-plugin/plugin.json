@@ -1,0 +1,25 @@
+{
+  "name": "opensourceit",
+  "description": "Rebuild what an existing app does as an original open-source project, clean-room style: prior-art check first, public-info recon, a functional spec, open-source building blocks with licence checks, architecture, build, and release readiness.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Mohamed Ansar",
+    "url": "https://github.com/ansarbuilds"
+  },
+  "homepage": "https://github.com/ansarbuilds/opensourceit",
+  "repository": "https://github.com/ansarbuilds/opensourceit",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "antigravity",
+    "open-source",
+    "open-source-alternative",
+    "clean-room",
+    "licensing",
+    "app-clone"
+  ],
+  "skills": [
+    "./skills/opensourceit"
+  ]
+}

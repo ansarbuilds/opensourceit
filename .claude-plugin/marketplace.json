@@ -1,0 +1,16 @@
+{
+  "name": "opensourceit",
+  "owner": {
+    "name": "Mohamed Ansar",
+    "url": "https://github.com/ansarbuilds"
+  },
+  "description": "opensourceit: turn any app into an original open-source project.",
+  "plugins": [
+    {
+      "name": "opensourceit",
+      "source": "./",
+      "description": "Rebuild what an existing app does as an original open-source project, clean-room style.",
+      "category": "development"
+    }
+  ]
+}

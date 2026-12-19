@@ -1,0 +1,29 @@
+id,feature,priority,acceptance,status,notes
+F01,Start and stop from global shortcut or menu bar,must,"Given the app is running, when the user presses the shortcut, then the input bar appears within 200 ms and pressing it again closes it",todo,
+F02,Typed instructions,must,"Given the bar is open, when the user types an instruction and presses Return, then the planner receives it",todo,
+F03,Push-to-talk voice with on-device transcription,must,"Given microphone permission, when the user holds the shortcut and speaks, then the transcript appears live and no audio leaves the device",todo,
+F04,Switch between voice and typing in one session,should,"Given a voice session, when the user starts typing, then listening stops and the typed text joins the same task",todo,
+F05,Read the frontmost app's accessibility tree,must,"Given accessibility permission, when a step is planned, then the model receives a numbered list of the window's controls with roles and labels",todo,
+F06,Screenshot plus on-device text recognition fallback,must,"Given an app that exposes no usable accessibility tree, when a step is planned, then a screenshot with recognised text and boxes is used instead",todo,
+F07,Optional continuous screen stream for live-video providers,could,"Given a provider that accepts live video and the user's opt-in, when a session runs, then the screen is streamed only for the session's length",todo,Privacy cost: off by default
+F08,"Click, type, press keys, scroll, open apps and URLs",must,"Given a planned action, when it runs, then the effect matches the action in a test app for each action type",todo,
+F09,Several actions per model turn,should,"Given a multi-step instruction, when the model returns a batch, then actions run in order and stop at the first failure",todo,
+F10,Start acting while the user is still talking,could,"Given a long spoken instruction, when the first step is complete in the transcript, then it begins before the user finishes",todo,
+F11,Highlight the target before acting,must,"Given any click or typing action, when it is about to run, then the target is outlined on the overlay for at least the configured delay",todo,
+F12,Overlay drawings and notes for show-me requests,should,"Given a request to show where something is, when it is found, then it is circled with a short note and nothing is clicked",todo,
+F13,Overlay colour settings,could,"Given settings, when the user picks colours, then the overlay uses them",todo,
+F14,Adjustable pointer speed,could,"Given settings, when speed is changed, then pointer movement duration changes accordingly",todo,
+F15,"Stop at any time (button, double Escape, shortcut)",must,"Given an action in progress, when the user triggers any stop control, then no further input is sent within 100 ms",todo,
+F16,Physical input pauses the agent,must,"Given an action in progress, when the user moves the mouse or presses a key, then the agent pauses and says so",todo,
+F17,Confirmation before risky actions,must,"Given an action matching the safety rules (send, delete, pay, quit with unsaved work, terminal input), when proposed, then it runs only after the user confirms, and a timeout cancels it",todo,Rules live in a readable file enforced outside the model
+F18,Screen content treated as data,must,"Given on-screen text that contains instructions, when planning, then it is passed to the model marked as untrusted and cannot trigger actions by itself",todo,Prompt-injection test suite
+F19,"Provider interface: local, OpenAI-compatible, hosted",must,"Given a configured provider of each kind, when a task runs, then it completes using that provider with no code change",todo,
+F20,Show what will be sent to a cloud provider,should,"Given a cloud provider, when it is first used with an app, then the user sees and approves the kind of data sent",todo,
+F21,Local action log; no screen or audio stored,must,"Given a finished task, when the user opens the log, then it lists each action with time and target, and no screenshots or audio exist on disk",todo,
+F22,MCP client for extra tools,should,"Given an MCP server in the config, when a task needs one of its tools, then the planner can call it",todo,
+F23,User scripts as tools,could,"Given a script declared in the config, when a task needs it, then it runs with the user's confirmation",todo,
+F24,Windows support,could,"Given Windows 11, when the same voice flow runs, then it works through UI Automation",todo,
+F25,Linux support,could,"Given GNOME or KDE on Wayland or X11, when the same flow runs, then it works through AT-SPI and the desktop portal",todo,
+S01,Vendor's proprietary realtime model,skip,,skip,Not a feature: the vendor's model. Replaced by F19
+S02,Vendor account and plan usage limits,skip,,skip,Not wanted in an open tool
+S03,Vendor's server-side safety classifiers,skip,,skip,Proprietary service. Replaced by local rules F17 and F18
